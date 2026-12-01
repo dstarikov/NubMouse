@@ -830,6 +830,55 @@
       font-size: 0.78rem;
     }
 
+    /* ---- Featured Store Card & GitHub Download Card ---- */
+    .store-dl-card {
+      margin: 18px 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, rgba(0, 164, 239, 0.14), rgba(24, 27, 34, 0.96) 58%);
+      border: 1px solid rgba(0, 164, 239, 0.45);
+      border-radius: 13px;
+      padding: 20px 22px;
+      box-shadow: 0 10px 30px rgba(0, 164, 239, 0.12);
+    }
+    .store-dl-card h4 {
+      margin: 0 0 5px;
+      font-size: 1.06rem;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+    .store-dl-card p {
+      margin: 0;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+    .btn-store {
+      background: #0078d4;
+      color: #fff;
+      box-shadow: 0 8px 24px rgba(0, 120, 212, 0.35);
+    }
+    .btn-store:hover {
+      background: #1084df;
+      transform: translateY(-1px);
+      box-shadow: 0 12px 28px rgba(0, 120, 212, 0.45);
+    }
+    .hero-badge.store-live {
+      border-color: rgba(0, 164, 239, 0.48);
+      background: linear-gradient(135deg, rgba(0, 164, 239, 0.13), var(--bg-card) 65%);
+    }
+    .hero-badge.store-live:hover {
+      border-color: rgba(0, 164, 239, 0.78);
+    }
+    .hero-badge.store-live .hero-badge-status {
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
     /* ---- GitHub Download Card (under Coming Soon channels) ---- */
     .gh-dl-card {
       margin-top: 14px;
@@ -1018,14 +1067,16 @@
           Brings <strong>Linux-style</strong> and classic <strong>TPMiddle</strong> TrackPoint behavior to Windows 10 &amp; 11: tap the middle button to open links in background tabs or close tabs, and hold + push for axis-locked smooth 2D scrolling in every app —
           plus optional 3D/CAD middle-drag and per-device profiles for ThinkPads, TEX Shura/Shinobi, and external mice.
         </p>
-        <div class="actions">
-          <a class="btn btn-primary" id="hero-dl" href="https://github.com/dstarikov/NubMouse/releases/latest">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            <span id="dl-label">Download from GitHub</span>
+        <div class="hero-channels" aria-label="Install channels" style="margin-top: 0; margin-bottom: 14px;">
+          <a class="hero-badge store-live" href="https://apps.microsoft.com/detail/9NRQHHWN54P7">
+            <span class="hero-badge-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 21 21"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg>
+            </span>
+            <span class="hero-badge-text">
+              <span class="hero-badge-name">Microsoft Store</span>
+              <span class="hero-badge-status">Recommended · Signed</span>
+            </span>
           </a>
-          <a class="btn btn-secondary" href="https://github.com/dstarikov/NubMouse">View Source</a>
-        </div>
-        <div class="hero-channels" aria-label="Install channels">
           <a class="hero-badge live" href="#scoop-card">
             <span class="hero-badge-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2.5C8.5 2.5 6 5 6 8.2c0 1.4.5 2.7 1.4 3.7L12 21.5l4.6-9.6c.9-1 1.4-2.3 1.4-3.7C18 5 15.5 2.5 12 2.5z" fill="#4ade80" fill-opacity="0.2" stroke="#4ade80" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="8.2" r="2.2" fill="#4ade80"/></svg>
@@ -1033,15 +1084,6 @@
             <span class="hero-badge-text">
               <span class="hero-badge-name">Scoop</span>
               <span class="hero-badge-status">Available now</span>
-            </span>
-          </a>
-          <a class="hero-badge" href="#install">
-            <span class="hero-badge-icon" aria-hidden="true">
-              <svg width="18" height="18" viewBox="0 0 21 21"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg>
-            </span>
-            <span class="hero-badge-text">
-              <span class="hero-badge-name">Microsoft Store</span>
-              <span class="hero-badge-status">In certification</span>
             </span>
           </a>
           <a class="hero-badge" href="https://github.com/microsoft/winget-pkgs/pull/489404">
@@ -1053,6 +1095,13 @@
               <span class="hero-badge-status">PR in review</span>
             </span>
           </a>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" id="hero-dl" href="https://github.com/dstarikov/NubMouse/releases/latest">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span id="dl-label">Download from GitHub</span>
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/dstarikov/NubMouse">View Source</a>
         </div>
         <a class="audit-link" href="#audit">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
@@ -1196,41 +1245,33 @@
         <div class="install-steps">
           <div>
             <div class="step-num">1</div>
-            <h4>Download</h4>
-            <p>Grab the single <code>NubMouse.exe</code> from the latest GitHub release.</p>
+            <h4>Install</h4>
+            <p>Get the signed app from the <strong>Microsoft Store</strong> (recommended), <strong>Scoop</strong>, or grab <code>NubMouse.exe</code> from GitHub.</p>
           </div>
           <div>
             <div class="step-num">2</div>
-            <h4>Run &amp; Install</h4>
-            <p>Click <strong>Install</strong> (per-user, no admin needed) or <strong>Just run it</strong> to try portably.</p>
+            <h4>Launch</h4>
+            <p>NubMouse starts in your system tray and auto-configures connected TrackPoints, TEX keyboards, and external mice.</p>
           </div>
           <div>
             <div class="step-num">3</div>
             <h4>Scroll &amp; Click</h4>
-            <p>On ELAN ThinkPads it configures the driver automatically. On older drivers, set Middle Button to "Middle Click" once.</p>
+            <p>On ELAN ThinkPads it switches the driver automatically. On older drivers, set Middle Button to "Middle Click" once.</p>
           </div>
         </div>
 
-        <div class="channels-grid" aria-label="Upcoming package manager channels">
-          <div class="channel-card" title="Microsoft Store MSIX submitted for certification">
-            <div class="channel-head">
-              <span class="channel-title">
-                <span class="channel-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 21 21"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg></span>
-                <span class="channel-name">Microsoft Store</span>
-              </span>
-              <span class="coming-badge">In certification</span>
-            </div>
-            <div class="channel-sub" style="font-family: inherit;">Signed MSIX · No SmartScreen</div>
+        <div id="store-card" class="store-dl-card">
+          <div>
+            <h4>
+              <svg width="19" height="19" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fba00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg>
+              <span>Microsoft Store</span>
+              <span class="gh-dl-live">Recommended</span>
+            </h4>
+            <p>Microsoft-signed MSIX (x64 &amp; ARM64) · Zero SmartScreen warning · Automatic Store updates.</p>
           </div>
-          <a class="channel-card" href="https://github.com/microsoft/winget-pkgs/pull/489404" title="View Winget PR #489404">
-            <div class="channel-head">
-              <span class="channel-title">
-                <span class="channel-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4" width="19" height="16" rx="3" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.7"/><path d="M7 9.5L10.5 12L7 14.5" stroke="#38bdf8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><line x1="12.5" y1="14.5" x2="17" y2="14.5" stroke="#38bdf8" stroke-width="1.9" stroke-linecap="round"/></svg></span>
-                <span class="channel-name">Winget</span>
-              </span>
-              <span class="coming-badge">PR in review</span>
-            </div>
-            <div class="channel-sub">winget install dstarikov.NubMouse</div>
+          <a class="btn btn-store" href="https://apps.microsoft.com/detail/9NRQHHWN54P7">
+            <svg width="17" height="17" viewBox="0 0 21 21" aria-hidden="true"><rect x="1" y="1" width="9" height="9" fill="#fff"/><rect x="11" y="1" width="9" height="9" fill="#fff" fill-opacity="0.9"/><rect x="1" y="11" width="9" height="9" fill="#fff" fill-opacity="0.9"/><rect x="11" y="11" width="9" height="9" fill="#fff" fill-opacity="0.8"/></svg>
+            <span>Get from Microsoft Store</span>
           </a>
         </div>
 
@@ -1250,8 +1291,8 @@
 
         <div class="gh-dl-card">
           <div class="gh-dl-info">
-            <h4>GitHub Releases <span class="gh-dl-live">Available now</span></h4>
-            <p>Single self-contained <code>NubMouse.exe</code> · SHA-256 verified · Install per-user or run portably.</p>
+            <h4>GitHub Releases <span class="gh-dl-live">Standalone / Portable</span></h4>
+            <p>Single self-contained <code>NubMouse.exe</code> · SHA-256 verified · Supports Run as administrator &amp; portable mode.</p>
           </div>
           <a class="btn btn-primary" id="install-dl" href="https://github.com/dstarikov/NubMouse/releases/latest">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -1259,10 +1300,21 @@
           </a>
         </div>
 
+        <a class="channel-card" style="margin-top: 12px;" href="https://github.com/microsoft/winget-pkgs/pull/489404" title="View Winget PR #489404">
+          <div class="channel-head">
+            <span class="channel-title">
+              <span class="channel-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4" width="19" height="16" rx="3" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.7"/><path d="M7 9.5L10.5 12L7 14.5" stroke="#38bdf8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><line x1="12.5" y1="14.5" x2="17" y2="14.5" stroke="#38bdf8" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+              <span class="channel-name">Winget</span>
+            </span>
+            <span class="coming-badge">PR #489404 in review</span>
+          </div>
+          <div class="channel-sub">winget install dstarikov.NubMouse</div>
+        </a>
+
         <div style="font-size:0.86rem; color:var(--muted); margin-top: 18px;">Prefer a portable config? Drop an empty <code>NubMouse.ini</code> next to <code>NubMouse.exe</code> and all settings stay in that file.</div>
 
         <div class="smartscreen-note">
-          <strong>Windows SmartScreen note:</strong> Because NubMouse is an independent, unsigned open-source app, Windows may show a SmartScreen warning the first time you run it. Click <strong>More info → Run anyway</strong>. Every release includes SHA-256 checksums, or you can audit and build it yourself in seconds below.
+          <strong>Windows SmartScreen note (standalone GitHub exe only):</strong> The <strong>Microsoft Store</strong> build is Microsoft-signed and installs with zero SmartScreen prompts. For the unsigned standalone <code>NubMouse.exe</code> from GitHub, click <strong>More info → Run anyway</strong>, verify the SHA-256 checksum, or build it yourself below.
         </div>
 
         <div style="margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--border);">

@@ -6,10 +6,23 @@
 
 <p align="center">
   ThinkPad &amp; pointing-stick middle-click, smooth scrolling, and 3D/CAD middle-drag for Windows.<br>
-  <strong><a href="https://dstarikov.github.io/NubMouse/">Website &amp; Download</a></strong> ·
-  <a href="https://github.com/dstarikov/NubMouse/releases/latest">Latest Release</a> ·
-  <a href="#prompt-suggestion-audit-it-with-your-ai-coding-agent">Audit it with AI</a> ·
-  <a href="docs/packaging.md">Packaging</a>
+  <strong><a href="https://dstarikov.github.io/NubMouse/">Website</a></strong> ·
+  <a href="https://apps.microsoft.com/detail/9NRQHHWN54P7">Microsoft Store</a> ·
+  <a href="https://github.com/dstarikov/NubMouse/releases/latest">GitHub Releases</a> ·
+  <a href="#install">Scoop &amp; Winget</a> ·
+  <a href="#prompt-suggestion-audit-it-with-your-ai-coding-agent">Audit it with AI</a>
+</p>
+
+<p align="center">
+  <a href="https://apps.microsoft.com/detail/9NRQHHWN54P7">
+    <img src="https://get.microsoft.com/images/en-us%20dark.svg" height="48" alt="Get it from Microsoft">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/dstarikov/NubMouse/releases/latest"><img src="https://img.shields.io/github/v/release/dstarikov/NubMouse?label=GitHub%20Release&style=for-the-badge&color=e61e28" alt="GitHub Release"></a>
+  <a href="https://github.com/dstarikov/scoop-bucket"><img src="https://img.shields.io/badge/Scoop-Available-22c55e?style=for-the-badge" alt="Scoop Available"></a>
+  <a href="https://github.com/microsoft/winget-pkgs/pull/489404"><img src="https://img.shields.io/badge/Winget-PR%20in%20review-0ea5e9?style=for-the-badge" alt="Winget PR"></a>
 </p>
 
 <p align="center">
@@ -75,6 +88,25 @@ few priorities:
   coalescing output thread, so scrolling feels immediate.
 
 ## Install
+
+### Microsoft Store *(Recommended — signed, zero SmartScreen)*
+
+Install the Microsoft-signed MSIX package (x64 & ARM64, automatic Store updates):
+
+- **[Get NubMouse from the Microsoft Store](https://apps.microsoft.com/detail/9NRQHHWN54P7)**
+
+### Scoop
+
+```powershell
+scoop bucket add dstarikov https://github.com/dstarikov/scoop-bucket
+scoop install nubmouse
+```
+
+### Winget *(PR in review)*
+
+Tracked in [microsoft/winget-pkgs#489404](https://github.com/microsoft/winget-pkgs/pull/489404) (`winget install dstarikov.NubMouse`).
+
+### Standalone / Portable (`NubMouse.exe` from GitHub)
 
 1. Download `NubMouse.exe` from the [latest release](../../releases/latest) and run it.
 2. Choose **Install**. By default it installs for your account only (no admin rights needed) and
